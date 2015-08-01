@@ -20,9 +20,10 @@ The book is over 400 pages (although a large part of that is appendices with sam
 * Related computer history in general
 * Design decisions/mistakes (according to Gustafson) made in previous formats
 * Discussions of potential savings in energy and storage
-* Ideas for (hardware) implementations (such as discussion of moving numbers between humans <-> unums <-> hardware)
-* The scratchpad layer. Hardware territory again. Although this has to be implemented in software for now to use unums, so I might change my mind on this.
-* Example scenarios comparing unums to floating point and traditional interval math. Again, not needed to implement unum math.
+* Example scenarios comparing unums to floating point and traditional interval math. Interesting to show potential benefits, not needed to implement unum math.
+* Most of the detailed ideas for (hardware) implementations - parts may be essential to get the unums implementation correct though, so some elements will need to be summarised anyway.
+* The scratchpad layer. Hardware territory again. But here as well part may have to be implemented in software for now to use unums, so I might change my mind on this.
+
 
 ## Other knowledge that the reader is expected to possess
 
